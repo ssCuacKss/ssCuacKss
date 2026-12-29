@@ -1,15 +1,15 @@
-# Hi there 👋, I'm Pablo Roldán Puebla
+# Hi there, I'm Pablo Roldán Puebla
 
 <p align="left">
   <img src="https://img.shields.io/badge/Status-Looking%20for%20Opportunities-brightgreen?style=flat-square" alt="Status" />
   <img src="https://img.shields.io/badge/Degree-Computer%20Science%20(Software%20Engineering)-blue?style=flat-square" alt="Degree" />
 </p>
 
-I am a **Junior Full-Stack Software Engineer** specialized in Software Engineering from the University of Córdoba. Passionate about designing and building scalable web applications, robust RESTful APIs, and optimizing engineering processes through efficient technological solutions.
+I am a **Junior Full-Stack Software Engineer** specialized in Software Engineering from the University of Córdoba. Passionate about designing and building scalable web applications, robust RESTful APIs, and optimizing engineering processes through efficient technological solutions. Now Studying a Master's degree at University of Córdoba about Computational Intelligence and Internet of Things, aimed at the learning of the networking technologies of the future, how to combine, build and optimize solutions in the vast new environment where everything is a source of moldable data.
 
 ---
 
-### 🛠️ My Technical Skillset
+### My Technical Skillset
 
 * **Frontend:** Angular 19, TypeScript, JavaScript, HTML, CSS
 * **Backend:** Java (Spring Boot), Node.js (Express), C, C++, C#, Python, PHP, JSP
@@ -19,7 +19,7 @@ I am a **Junior Full-Stack Software Engineer** specialized in Software Engineeri
 
 ---
 
-### 💼 Professional Experience
+### Professional Experience
 
 #### **Backend Software Engineer | Nter Solutions and Technologies** *(Jan 2026 – May 2026)*
 * Developed and maintained fast, secure, and well-structured RESTful APIs for enterprise client applications.
@@ -32,7 +32,7 @@ I am a **Junior Full-Stack Software Engineer** specialized in Software Engineeri
 
 ---
 
-### 🚀 Highlighted Projects
+### Highlighted Projects
 
 * **MoreSchedule (Final Degree Project - TFG)** | *University of Córdoba / Moresil S.L., 2025*
   * Designed and engineered a full-stack web application to automate and manage project schedules for heavy manufacturing and fabrication processes.
@@ -46,7 +46,7 @@ I am a **Junior Full-Stack Software Engineer** specialized in Software Engineeri
 * And more things you can find in my public repositories or deployed in companies I've been at
 ---
 
-### 🧠 My Engineering Philosophy
+### My Engineering Philosophy
 
 * **Problem-Solving First:** Tackling complex business logic and transforming requirements into clean, structured, and efficient code.
 * **Scalability & Clean Architecture:** Building maintainable backends and reactive frontends designed for real-world enterprise environments.
@@ -54,7 +54,7 @@ I am a **Junior Full-Stack Software Engineer** specialized in Software Engineeri
 
 ---
 
-### 📫 Get in Touch
+### Get in Touch
 
 * **Email:** [proldanpuebla@gmail.com](mailto:proldanpuebla@gmail.com)
 * **LinkedIn:** [Pablo Roldán Puebla](www.linkedin.com/in/pablomyprofile)
